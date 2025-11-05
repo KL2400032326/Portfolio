@@ -1,0 +1,4 @@
+:root{--muted:#9aa4b2;--accent:#60a5fa}
+.election-root{padding:12px}
+.election-grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:800px){.election-grid{grid-template-columns:360px 1fr}}

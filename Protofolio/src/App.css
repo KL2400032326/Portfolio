@@ -1,0 +1,45 @@
+:root{
+  --bg:#0f1724;
+  --card:#182338;
+  --muted:#9aa4b2;
+  --accent:#60a5fa;
+  --text:#e6eef8;
+}
+
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Segoe UI,system-ui,Arial;background:linear-gradient(180deg,#071029 0%,#071426 100%);color:var(--text)}
+.portfolio-root{max-width:960px;margin:32px auto;padding:20px}
+
+.hero{text-align:center;margin-bottom:20px}
+.profile-section{display:flex;flex-direction:column;align-items:center;gap:12px}
+.profile-photo{width:140px;height:140px;border-radius:50%;object-fit:cover;border:4px solid var(--accent);box-shadow:0 4px 12px rgba(96,165,250,0.3)}
+.profile-placeholder{width:140px;height:140px;border-radius:50%;background:var(--card);display:flex;align-items:center;justify-content:center;font-size:3rem;border:4px solid var(--accent)}
+
+.hero h1{font-size:2.2rem;margin:0}
+.job-title{color:var(--accent);font-size:1.2rem;font-weight:600;margin:4px 0}
+.address{color:var(--muted);font-size:0.95rem;margin:2px 0}
+.subtitle{color:var(--muted);margin-top:6px}
+
+.content{display:grid;grid-template-columns:1fr;gap:18px}
+.card{background:var(--card);padding:18px;border-radius:10px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+
+.skills-grid{display:flex;flex-wrap:wrap;gap:10px}
+.skill-tag{background:linear-gradient(135deg,var(--accent),#3b82f6);color:#fff;padding:8px 16px;border-radius:20px;font-size:0.9rem;font-weight:500}
+
+.certifications ul{list-style:none;padding:0;margin:0}
+.certifications li{padding:10px 0;border-bottom:1px dashed rgba(255,255,255,0.04);font-size:1rem}
+.certifications li:last-child{border-bottom:0}
+
+.education ul,.projects ul{list-style:none;padding:0;margin:0}
+.education li{padding:12px 0;border-bottom:1px dashed rgba(255,255,255,0.04)}
+.education li:last-child{border-bottom:0}
+.cgpa{margin-top:6px;color:var(--accent);font-weight:600}
+.muted{color:var(--muted);font-size:0.95rem;margin-left:8px}
+.projects .project-item{padding:10px 0}
+.project-desc{color:var(--muted);font-size:0.95rem}
+.footer{text-align:center;margin-top:20px;color:var(--muted);font-size:0.95rem}
+
+@media(min-width:800px){
+  .content{grid-template-columns:1fr 1fr}
+}
+

@@ -1,0 +1,19 @@
+HOW TO ADD YOUR PROFILE PHOTO:
+
+1. Save your profile photo as "profile.jpg" in this folder (src/assets/)
+2. Open src/App.jsx
+3. Uncomment line 3:
+   Change: // import profilePhoto from './assets/profile.jpg'
+   To:     import profilePhoto from './assets/profile.jpg'
+   
+4. Uncomment line 11:
+   Change: {/* <img src={profilePhoto} alt="Profile" className="profile-photo" /> */}
+   To:     <img src={profilePhoto} alt="Profile" className="profile-photo" />
+   
+5. Delete or comment out line 12 (the placeholder):
+   Delete: <div className="profile-placeholder">📷</div>
+
+Your profile photo will then appear in the portfolio!
+
+Supported formats: .jpg, .jpeg, .png, .webp
+Recommended size: 400x400px or larger (square aspect ratio works best)
